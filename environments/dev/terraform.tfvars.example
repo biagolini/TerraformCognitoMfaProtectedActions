@@ -1,0 +1,9 @@
+# Environment-specific variables
+# Copy this file to terraform.tfvars and fill with your values
+# DO NOT commit terraform.tfvars to version control
+
+aws_region     = "us-east-1"
+aws_profile    = "your-aws-profile"
+ses_email_arn  = "arn:aws:ses:us-east-1:123456789012:identity/example.com"
+ses_from_email = "no-reply@example.com"
+seed_users     = ["user1@example.com", "user2@example.com"]

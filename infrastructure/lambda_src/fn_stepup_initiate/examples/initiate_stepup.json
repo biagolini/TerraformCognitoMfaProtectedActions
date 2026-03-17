@@ -1,0 +1,14 @@
+{
+  "httpMethod": "POST",
+  "headers": {
+    "Authorization": "Bearer VALID_ACCESS_TOKEN"
+  },
+  "requestContext": {
+    "authorizer": {
+      "claims": {
+        "sub": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      }
+    }
+  },
+  "body": "{\"transferId\": \"REPLACE_WITH_TRANSFER_ID\"}"
+}
